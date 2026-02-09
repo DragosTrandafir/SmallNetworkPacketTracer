@@ -5,7 +5,8 @@
 ### Project Overview: SmallNetworkPacketTracer
 
 This project demonstrates a comprehensive Network Infrastructure Design using Cisco Packet Tracer, focusing on efficient IP address management and cross-device connectivity. It showcases the implementation of a segmented network architecture tailored to specific departmental or sub-network requirements.
-Technical Specifications
+
+### Technical Specifications:
 
 -   IP Schema & Subnetting: Developed using a base Network IP of 166.4.251.0 and a /25 mask (255.255.255.128), effectively dividing the address space into five distinct functional sub-networks (N1 through N5) to optimize host capacity and minimize broadcast domains.
 
